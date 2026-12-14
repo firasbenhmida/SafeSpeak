@@ -1,114 +1,152 @@
-# SafeSpeak
+# SafeSpeak – Secure Messaging Application
 
-SafeSpeak is an encrypted peer-to-peer messaging application with group chat features, built using HTML, CSS, JavaScript, and Python (Django framework).
+SafeSpeak is a secure messaging application developed using Python and Django. It provides private communication through end-to-end encryption, real-time peer-to-peer messaging, and group chat functionality.
 
-## Features
-- **End-to-End Encryption**: All messages are encrypted to ensure privacy and security.
-- **Peer-to-Peer Messaging**: Users can communicate directly with each other without intermediaries.
-- **Group Chats**: Users can create and participate in group chats with multiple participants.
-- **Emojis**: Includes support for emojis to enhance the messaging experience.
-- **Block User**: You can Block And Unblock your friend
-- **Delete Message**: You can delete a message you sent
-- **Ip Restriction**: You can Block Ip access
-- **Admin Menu for group chats**: Group admin has permissions
-- **Customized profile**: You can edit and update your profile infos and pincture whenever you want.
-- **User Management**: Admins can block or delete users as needed.
-- **Responsive Design**: Utilizes responsive HTML and CSS templates to ensure a seamless experience across devices.
+The application includes user management, customizable profiles, group administration, and additional security features designed to improve privacy and communication.
 
-## Technologies Used
-- **Frontend**: HTML, CSS
-- **Backend**: Python (Django framework)
-- **Database**: [Sql Built-In]
-- **Encryption**: [Asgi & fernet]
-- **Frontend**: HTML, CSS, JavaScript, Ajax
-- **Backend**: Python (Django framework)
-- **Django Modules**: Django Channels, Websockets, Django REST framework
-- **Database**: MySQL
-- **SMTP**: Simple Mail Transfer Protocol
-- **Encryption**: Cryptography Python module, Fernet
-- **ASGI Server**: Daphne
-- **Containerization**: Docker
+## 🎥 Project Demonstration
 
-## Directory Structure
+Watch the video demonstration to explore SafeSpeak's features and application workflow.
 
-myproject/
-myproject/
-├── Projet-Integre/
+[![SafeSpeak – Project Demo](https://img.youtube.com/vi/BOHQzQ0THdk/maxresdefault.jpg)](https://youtu.be/BOHQzQ0THdk)
+
+**[▶ Watch the full demonstration on YouTube](https://youtu.be/BOHQzQ0THdk)**
+
+---
+
+## ✨ Features
+
+### Messaging and Communication
+- **End-to-End Encryption:** Messages are encrypted to protect private communications.
+- **Real-Time Messaging:** Instant communication using Django Channels and WebSockets.
+- **Group Chats:** Create and participate in conversations with multiple users.
+- **Message Deletion:** Delete messages you have sent.
+- **Emoji Support:** Use emojis in conversations.
+
+### Security and User Management
+- **User Blocking:** Block and unblock other users.
+- **IP Restriction:** Restrict access based on IP addresses.
+- **User Management:** Administrators can block or delete user accounts.
+- **Group Administration:** Group administrators have dedicated permissions to manage their conversations.
+
+### User Experience
+- **Customized Profiles:** Update profile information and profile pictures.
+- **Responsive Design:** Interface designed to work across different screen sizes.
+- **User Registration and Authentication:** Account creation and login functionality.
+
+---
+
+## 🛠️ Technologies Used
+
+| Category | Technologies |
+|---|---|
+| Frontend | HTML, CSS, JavaScript, AJAX |
+| Backend | Python, Django |
+| Real-Time Communication | Django Channels, WebSockets |
+| API | Django REST Framework |
+| Database | MySQL |
+| Encryption | Python Cryptography, Fernet |
+| ASGI Server | Daphne |
+| Email | SMTP |
+| Containerization | Docker |
+
+---
+
+## 📁 Project Structure
+
+```text
+Projet-Integre/
+│
+├── myproject/
+│   ├── blog/
+│   │   ├── admin.py
+│   │   ├── apps.py
+│   │   ├── consumers.py
+│   │   ├── forms.py
+│   │   ├── migrations/
+│   │   ├── models.py
+│   │   ├── routing.py
+│   │   ├── static/
+│   │   ├── templatetags/
+│   │   ├── tests.py
+│   │   ├── urls.py
+│   │   └── views.py
+│   │
+│   └── users/
+│       ├── admin.py
+│       ├── apps.py
+│       ├── forms.py
+│       ├── migrations/
+│       ├── static/
+│       ├── templates/
+│       ├── tests.py
+│       ├── urls.py
+│       └── views.py
+│
 └── README.md
+```
 
-./myproject/
+---
 
-├── blog/
+## 📸 Application Screenshots
 
-│ ├── init.py
+### Contact Us Page
+![Contact Us Page](https://github.com/firas005/Projet-Integre/blob/117bfd01b839a62b78653a1b8dd5566156665c11/contactus.png?raw=true)
 
-│ ├── admin.py
+### Registration Page
+![Registration Page](https://github.com/firas005/Projet-Integre/blob/79a49dd7af340ce0abcec264ae5c218bcac135cc/signup.png?raw=true)
 
-│ ├── apps.py
-│ ├── consumers.py
+### Login Page
+![Login Page](https://github.com/firas005/Projet-Integre/blob/6ee5087594125343622510372be172bb684d7190/Login.png?raw=true)
 
-│ ├── forms.py
+### User Profile
+![User Profile](https://github.com/firas005/Projet-Integre/blob/d695cbd085b60f4bcb6051f08f98d82882e630ff/cstz62hh.png?raw=true)
 
-│ ├── migrations/
+### Main Messaging Page
+![Main Messaging Page](https://github.com/firas005/Projet-Integre/blob/7b22fae30fd610689151f665210f7fa46383dc6f/msgcontact.png?raw=true)
 
-│ ├── models.py
+### Group Chats
+![Group Chats](https://github.com/firas005/Projet-Integre/blob/7b22fae30fd610689151f665210f7fa46383dc6f/groupchatstemplate.png?raw=true)
 
-│ ├── routing.py
+### Encryption
+![Encryption](https://github.com/firas005/Projet-Integre/blob/f995394bfdf45ce500e80afcefa506e4056208cf/vv.png?raw=true)
 
-│ ├── static/
+---
 
-│ ├── templatetags/
+## 🚀 Getting Started
 
-│ ├── tests.py
+### 1. Clone the Repository
 
-│ ├── urls.py
+```bash
+git clone https://github.com/firas005/Projet-Integre.git
+```
 
-│ └── views.py
+### 2. Navigate to the Project Directory
 
-└── users/
-├── init.py
+```bash
+cd Projet-Integre
+```
 
-├── admin.py
+### 3. Install Dependencies
 
-├── apps.py
+Install the required Python dependencies using the project's requirements file, if available:
 
-├── forms.py
+```bash
+pip install -r requirements.txt
+```
 
-├── migrations/
+### 4. Run the Application
 
-├── models.py
+Follow the Django project configuration and deployment instructions to start the application.
 
-├── static/
+---
 
-├── templates/
+## 👨‍💻 Author
 
-├── tests.py
+**Firas Ben Hmida**
 
-├── urls.py
+GitHub: [@firas005](https://github.com/firas005)
 
-└── views.py
+---
 
-![Alt text](https://github.com/firas005/Projet-Integre/blob/117bfd01b839a62b78653a1b8dd5566156665c11/contactus.png)"Contact Us Page "
-
-
-![Alt text](https://github.com/firas005/Projet-Integre/blob/79a49dd7af340ce0abcec264ae5c218bcac135cc/signup.png)"Register Page"
-
-![Alt text](https://github.com/firas005/Projet-Integre/blob/6ee5087594125343622510372be172bb684d7190/Login.png )"Login Page"
-
-![Alt text](https://github.com/firas005/Projet-Integre/blob/d695cbd085b60f4bcb6051f08f98d82882e630ff/cstz62hh.png)"Profile View"
-
-![Alt text](https://github.com/firas005/Projet-Integre/blob/7b22fae30fd610689151f665210f7fa46383dc6f/msgcontact.png)"Main Page"
-
-![Alt text](https://github.com/firas005/Projet-Integre/blob/7b22fae30fd610689151f665210f7fa46383dc6f/groupchatstemplate.png)"Group Chats"
-
-![Alt text](https://github.com/firas005/Projet-Integre/blob/f995394bfdf45ce500e80afcefa506e4056208cf/vv.png)"Encryption"
-
-
-## Getting Started
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/firas005/Projet-Integre.git
-
-
-
-   
+*SafeSpeak – Private communication through secure messaging.*
